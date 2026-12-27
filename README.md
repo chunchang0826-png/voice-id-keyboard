@@ -4,7 +4,7 @@
 
 ## 下載
 
-**[下載 1.3 版](https://github.com/chunchang0826-png/voice-id-keyboard/raw/main/聲紋輸入法_v1.3.apk)**（約 13 MB）
+**[下載最新版](https://github.com/chunchang0826-png/voice-id-keyboard/raw/main/voice-id-keyboard.apk)**（約 13 MB）
 
 - 需要安卓 8.0 以上的手機，蘋果手機不能用。
 - 第一次開啟會再下載約 270 MB 的語音模型，請連無線網路。
